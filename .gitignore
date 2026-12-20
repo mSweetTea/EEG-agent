@@ -1,0 +1,13 @@
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.idea/
+.vscode/
+config.toml
+.env
+.env.*
+data/
+eeg_service/tools/localModels/
+eval/results_*.json
+.publish-eeg-agent/
